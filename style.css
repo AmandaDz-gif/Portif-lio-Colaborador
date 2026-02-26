@@ -1,0 +1,61 @@
+
+body {
+    margin: 0;
+    background-color: #f2faff;
+    font-family: Arial, sans-serif; 
+}
+
+
+header {
+    background-color: #87cefa;
+    padding: 40px 10%;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+header h1 {
+    font-family: "Lora", serif; 
+    border-bottom: 2px solid white;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+
+.container-principal {
+    display: flex; 
+    min-height: 80vh;
+}
+
+.conteudo-texto {
+    flex: 1; 
+    padding: 50px 10%;
+}
+
+.imagem-nuvens {
+    flex: 1; 
+    background-image: url('Clouds.imagem.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+.colunas-listas {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.colunas-listas h3 {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+footer {
+    background-color:#87cefa;
+    color:white;
+    text-align: center;
+    padding: 20px;
+    font-size: 10px;
+}
